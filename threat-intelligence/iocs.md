@@ -1,4 +1,4 @@
-#Format: (indicator, type, value)
+# Format: (indicator, type, value)
     
   ("main.js", "SHA-256",
      "b0cefb66b953e5184b6adb3035e9e267335ac5eabfe1848e07834777b9397b74"),
