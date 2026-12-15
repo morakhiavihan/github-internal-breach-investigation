@@ -1,4 +1,4 @@
-#Format: (technique_id, technique_name, confidence, basis)
+# Format: (technique_id, technique_name, confidence, basis)
 
 mitre_mappings: 
   
